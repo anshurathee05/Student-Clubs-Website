@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BML University Clubs</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <img src="image.png" alt="BMU Logo" class="logo-circle">
+                    <span class="brand-text">BMU</span>
+                </div>
+                <span class="nav-title">University Clubs</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/events" class="nav-link">Events</a>
+                <a href="/signup" class="nav-link" id="signupNavLink">Sign Up</a>
+                <a href="/profile" class="nav-link" id="profileNavLink" style="display: none;">Profile</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+            <script>
+                // Check if user is logged in and show/hide navigation links
+                document.addEventListener('DOMContentLoaded', () => {
+                    const currentStudent = localStorage.getItem('currentStudent');
+                    const signupLink = document.getElementById('signupNavLink');
+                    const profileLink = document.getElementById('profileNavLink');
+                    
+                    if (currentStudent) {
+                        if (signupLink) signupLink.style.display = 'none';
+                        if (profileLink) profileLink.style.display = 'block';
+                    } else {
+                        if (signupLink) signupLink.style.display = 'block';
+                        if (profileLink) profileLink.style.display = 'none';
+                    }
+                });
+            </script>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div id="mainContent">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Discover Your Passion at BML Munjal University</h1>
+                    <p class="hero-description">
+                        Join one of our 20+ clubs organized under three dynamic boards. 
+                        Whether you're passionate about technology, arts, or sports, there's a 
+                        place for you to grow, learn, and make lasting connections.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="/signup" class="btn btn-primary">Join Now - Sign Up</a>
+                        <button class="btn btn-secondary" onclick="document.querySelector('.discover-section').scrollIntoView({behavior: 'smooth'})">Explore Clubs</button>
+                        <a href="/events" class="btn btn-secondary">View Events</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://static.businessworld.in/1594299355_OCkjwe_imgonline_com_ua_resize_VSfSLZzDNSq.jpg" alt="BML University Building">
+                </div>
+            </div>
+        </section>
+
+        <!-- Discover Community Section -->
+        <section class="discover-section">
+            <div class="container">
+                <h2 class="section-title">Discover Your Community</h2>
+                <p class="section-description">
+                    Discover opportunities across cultural, technical, and sports activities. Each board offers unique experiences 
+                    designed to help you develop skills, build relationships, and pursue your passions.
+                </p>
+                
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search clubs, activities, or interests...">
+                    </div>
+                    <div class="filter-dropdown">
+                        <i class="fas fa-filter"></i>
+                        <select>
+                            <option>All</option>
+                            <option>Academic</option>
+                            <option>Arts</option>
+                            <option>Recreation</option>
+                            <option>Service</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Clubs Grid -->
+                <div class="clubs-grid">
+                    <!-- Dynamic content will be loaded here via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Governance Section -->
+        <section class="governance-section">
+            <div class="container">
+                <h2 class="section-title">Governance & Structure</h2>
+                <p class="section-description">
+                    Our clubs operate under a well-structured governance model that empowers students while ensuring 
+                    quality and sustainability through faculty guidance.
+                </p>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 class="stat-number">20+</h3>
+                        <p class="stat-label">Active Clubs</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">100%</h3>
+                        <p class="stat-label">Student-Led</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">Year-Round</h3>
+                        <p class="stat-label">Activities</p>
+                    </div>
+                </div>
+
+                <div class="governance-grid">
+                    <div class="governance-card">
+                        <div class="governance-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4 class="governance-title">Student Leadership</h4>
+                        <p class="governance-description">
+                            Each club is led by elected student Presidents who drive 
+                            vision and activities throughout the academic year.
+                        </p>
+                    </div>
+
+                    <div class="governance-card">
+                        <div class="governance-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <h4 class="governance-title">Annual Budgets</h4>
+                        <p class="governance-description">
+                            Each club receives a dedicated annual budget to support their 
+                            activities, events, and resource needs.
+                        </p>
+                    </div>
+
+                    <div class="governance-card">
+                        <div class="governance-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h4 class="governance-title">Structured Planning</h4>
+                        <p class="governance-description">
+                            Clubs operate with pre-defined annual plans, ensuring 
+                            consistent and meaningful engagement for members.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Events Page -->
+    <div id="eventsPage" class="events-page" style="display: none;">
+        <section class="events-hero">
+            <div class="container">
+                <h1 class="events-hero-title">Upcoming Events</h1>
+                <p class="events-hero-description">
+                    Stay updated with all the exciting events happening across different clubs. 
+                    Register early to secure your spot!
+                </p>
+            </div>
+        </section>
+
+        <section class="events-section">
+            <div class="container">
+                <!-- Event Filters -->
+                <div class="events-filters">
+                    <button class="filter-btn active" data-filter="all">All Events</button>
+                    <button class="filter-btn" data-filter="academic">Academic</button>
+                    <button class="filter-btn" data-filter="arts">Arts</button>
+                    <button class="filter-btn" data-filter="service">Service</button>
+                    <button class="filter-btn" data-filter="recreation">Recreation</button>
+                    <button class="filter-btn" data-filter="featured">Featured</button>
+                </div>
+
+                <!-- Events Grid -->
+                <div class="all-events-grid">
+                    <!-- Events will be loaded dynamically -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal -->
+    <div id="clubModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <img id="modalClubImage" src="" alt="Club Image" class="modal-image">
+                <div class="modal-header-content">
+                    <h2 id="modalClubTitle" class="modal-title"></h2>
+                    <div id="modalTags" class="modal-tags"></div>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p id="modalClubDescription" class="modal-description"></p>
+                <div class="modal-info-grid">
+                    <div class="modal-info-item">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <span class="modal-info-label">Members</span>
+                            <span id="modalMembers" class="modal-info-value"></span>
+                        </div>
+                    </div>
+                    <div class="modal-info-item">
+                        <i class="fas fa-user-tie"></i>
+                        <div>
+                            <span class="modal-info-label">President</span>
+                            <span id="modalPresident" class="modal-info-value"></span>
+                        </div>
+                    </div>
+                    <div class="modal-info-item">
+                        <i class="fas fa-calendar-check"></i>
+                        <div>
+                            <span class="modal-info-label">Founded</span>
+                            <span id="modalFounded" class="modal-info-value"></span>
+                        </div>
+                    </div>
+                    <div class="modal-info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <span class="modal-info-label">Schedule</span>
+                            <span id="modalSchedule" class="modal-info-value"></span>
+                        </div>
+                    </div>
+                    <div class="modal-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="modal-info-label">Location</span>
+                            <span id="modalLocation" class="modal-info-value"></span>
+                        </div>
+                    </div>
+                    <div class="modal-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="modal-info-label">Email</span>
+                            <span id="modalEmail" class="modal-info-value"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button id="joinClubBtn" class="btn modal-btn-primary">Join Club</button>
+                    <button id="knowMoreBtn" class="btn modal-btn-secondary">Know More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Detail Page -->
+    <div id="detailPage" class="detail-page">
+        <div class="detail-header">
+            <button class="detail-back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Clubs
+            </button>
+        </div>
+        <div class="detail-content">
+            <div class="detail-hero">
+                <img id="detailClubImage" src="" alt="Club" class="detail-hero-image">
+                <div class="detail-hero-overlay">
+                    <h1 id="detailClubTitle" class="detail-hero-title"></h1>
+                </div>
+            </div>
+
+            <div class="detail-container">
+                <section class="detail-section">
+                    <h2 class="detail-section-title">About the Club</h2>
+                    <p id="detailClubDescription" class="detail-text"></p>
+                </section>
+
+                <section class="detail-section">
+                    <h2 class="detail-section-title">Quick Info</h2>
+                    <div class="detail-info-grid">
+                        <div class="detail-info-card">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <span class="detail-info-label">Members</span>
+                                <span id="detailMembers" class="detail-info-value"></span>
+                            </div>
+                        </div>
+                        <div class="detail-info-card">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <span class="detail-info-label">Schedule</span>
+                                <span id="detailSchedule" class="detail-info-value"></span>
+                            </div>
+                        </div>
+                        <div class="detail-info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="detail-info-label">Location</span>
+                                <span id="detailLocation" class="detail-info-value"></span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="detail-section">
+                    <h2 class="detail-section-title">Upcoming Events</h2>
+                    <div class="events-grid">
+                        <!-- Events will be dynamically loaded -->
+                    </div>
+                </section>
+
+                <section class="detail-section">
+                    <h2 class="detail-section-title">Gallery</h2>
+                    <div class="gallery-grid">
+                        <!-- Gallery will be dynamically loaded -->
+                    </div>
+                </section>
+
+                <section class="detail-section">
+                    <h2 class="detail-section-title">Contact Information</h2>
+                    <div class="contact-info-grid">
+                        <div class="contact-info-item">
+                            <i class="fas fa-user-tie"></i>
+                            <div>
+                                <span class="contact-label">President</span>
+                                <span id="contactPresident" class="contact-value"></span>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span id="contactEmail" class="contact-value"></span>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <span id="contactPhone" class="contact-value"></span>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fab fa-instagram"></i>
+                            <div>
+                                <span class="contact-label">Social</span>
+                                <span id="contactSocial" class="contact-value"></span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 class="footer-title">BML Munjal University</h4>
+                    <p class="footer-description">
+                        Empowering students through diverse clubs and activities that foster personal 
+                        growth, leadership, and community engagement.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showHome(); return false;">Home</a></li>
+                        <li><a href="#" onclick="showEventsPage(); return false;">Events</a></li>
+                        <li><a href="#">Initiatives</a></li>
+                        <li><a href="#">Governance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Boards</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">BCCA - Cultural & Creative</a></li>
+                        <li><a href="#">BTS - Technical Societies</a></li>
+                        <li><a href="#">BSA - Sports Activities</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">Contact</h4>
+                    <div class="contact-info">
+                        <p>Student Activities Office</p>
+                        <p>BML Munjal University</p>
+                        <p>Gurugram, Haryana</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 BML Munjal University. All rights reserved.</p>
+                <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    <i class="fas fa-chevron-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

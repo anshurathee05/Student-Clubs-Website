@@ -1,0 +1,516 @@
+{
+  "clubs": [
+    {
+      "id": 1,
+      "title": "Debate Society",
+      "category": "academic",
+      "categoryName": "Academic",
+      "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=300&fit=crop",
+      "shortDescription": "Develop critical thinking and public speaking skills through structured debates and competitions. Engage...",
+      "fullDescription": "Develop critical thinking and public speaking skills through structured debates and competitions. Engage with current events and complex topics affecting India and the world.",
+      "members": 78,
+      "president": "Rohan Khanna",
+      "founded": "2011",
+      "schedule": "Thursdays 7:00 PM",
+      "location": "School of Management, Seminar Hall 150",
+      "email": "debate@bmu.edu.in",
+      "phone": "+91 98765 43210",
+      "social": "@bmudebate",
+      "tags": ["Public Speaking", "Critical Thinking", "Competition"],
+      "events": [
+        {
+          "title": "Inter-College Debate Championship",
+          "date": "Nov 15, 2024",
+          "description": "Annual debate competition featuring teams from top universities across India.",
+          "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Guest Lecture: The Art of Persuasion",
+          "date": "Nov 22, 2024",
+          "description": "Learn from renowned debater Dr. Priya Menon about effective communication strategies.",
+          "image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Parliamentary Debate Workshop",
+          "date": "Dec 5, 2024",
+          "description": "Intensive weekend workshop on British Parliamentary debate format with mock sessions.",
+          "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?w=400&h=250&fit=crop"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=400&h=300&fit=crop",
+          "caption": "National Debate Competition 2024"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=400&h=300&fit=crop",
+          "caption": "Weekly Practice Session"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=400&h=300&fit=crop",
+          "caption": "Team Building Workshop"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=400&h=300&fit=crop",
+          "caption": "Winners Trophy 2023"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=400&h=300&fit=crop",
+          "caption": "Guest Speaker Event"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&h=300&fit=crop",
+          "caption": "Strategy Planning Meeting"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Environmental Action Group",
+      "category": "service",
+      "categoryName": "Service",
+      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400&h=300&fit=crop",
+      "shortDescription": "Working towards a sustainable future through campus initiatives, beach cleanups, and environmental...",
+      "fullDescription": "Working towards a sustainable future through campus initiatives, beach cleanups, and environmental awareness programs. Join us in making a positive impact on our planet.",
+      "members": 156,
+      "president": "Priya Sharma",
+      "founded": "2015",
+      "schedule": "Wednesdays 5:30 PM",
+      "location": "Student Center, Room 201",
+      "email": "eag@bmu.edu.in",
+      "phone": "+91 98765 43211",
+      "social": "@bmueag",
+      "tags": ["Environment", "Sustainability", "Community Service"],
+      "events": [
+        {
+          "title": "Campus Tree Plantation Drive",
+          "date": "Nov 18, 2024",
+          "description": "Plant 500+ trees across campus. All students welcome to participate in this green initiative.",
+          "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Beach Cleanup Campaign",
+          "date": "Nov 25, 2024",
+          "description": "Join us for a day trip to clean Damdama Lake and surrounding areas. Transportation provided.",
+          "image": "https://images.unsplash.com/photo-1618477247222-acbdb0e159b3?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Sustainability Workshop",
+          "date": "Dec 8, 2024",
+          "description": "Learn about sustainable living practices, waste reduction, and eco-friendly alternatives.",
+          "image": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&h=250&fit=crop"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400&h=300&fit=crop",
+          "caption": "Tree Plantation Drive 2024"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=400&h=300&fit=crop",
+          "caption": "Recycling Workshop"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1618477247222-acbdb0e159b3?w=400&h=250&fit=crop",
+          "caption": "Community Garden Project"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&h=250&fit=crop",
+          "caption": "Sustainability Seminar"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400&h=300&fit=crop",
+          "caption": "Earth Day Celebration"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=400&h=300&fit=crop",
+          "caption": "Beach Cleanup Day"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Computer Science Society",
+      "category": "academic",
+      "categoryName": "Academic",
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=300&fit=crop",
+      "shortDescription": "A community for tech enthusiasts, organizing hackathons, coding workshops, and industry talks. Join...",
+      "fullDescription": "A community for tech enthusiasts, organizing hackathons, coding workshops, and industry talks. Join us to enhance your programming skills and network with like-minded individuals.",
+      "members": 245,
+      "president": "Arjun Patel",
+      "founded": "2010",
+      "schedule": "Thursdays 6:00 PM",
+      "location": "Computer Lab, Block C",
+      "email": "css@bmu.edu.in",
+      "phone": "+91 98765 43212",
+      "social": "@bmucss",
+      "tags": ["Programming", "Technology", "Hackathons"],
+      "events": [
+        {
+          "title": "HackBMU 2024 - 48hr Hackathon",
+          "date": "Nov 20-22, 2024",
+          "description": "Annual flagship hackathon with prizes worth ₹5 lakhs. Build innovative solutions to real-world problems.",
+          "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Web Development Bootcamp",
+          "date": "Dec 1-3, 2024",
+          "description": "Intensive 3-day bootcamp on MERN stack development. From basics to deployment.",
+          "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Industry Talk: Career in AI/ML",
+          "date": "Dec 10, 2024",
+          "description": "Guest lecture by Google engineer on AI/ML career paths and required skills.",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=250&fit=crop"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=400&h=300&fit=crop",
+          "caption": "HackBMU 2023 Finals"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop",
+          "caption": "Coding Workshop"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=300&fit=crop",
+          "caption": "AI/ML Seminar"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=300&fit=crop",
+          "caption": "Project Showcase"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=400&h=300&fit=crop",
+          "caption": "Team Collaboration"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=400&h=300&fit=crop",
+          "caption": "Industry Visit"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Photography Club",
+      "category": "arts",
+      "categoryName": "Arts",
+      "image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=400&h=300&fit=crop",
+      "shortDescription": "Capture moments and express creativity through the lens. We organize photo walks, workshops...",
+      "fullDescription": "Capture moments and express creativity through the lens. We organize photo walks, workshops, and exhibitions to help you develop your photography skills.",
+      "members": 89,
+      "president": "Neha Gupta",
+      "founded": "2013",
+      "schedule": "Mondays 4:30 PM",
+      "location": "Arts Building, Studio 3",
+      "email": "photo@bmu.edu.in",
+      "phone": "+91 98765 43213",
+      "social": "@bmuphoto",
+      "tags": ["Photography", "Art", "Creative"],
+      "events": [
+        {
+          "title": "Campus Photo Walk",
+          "date": "Nov 17, 2024",
+          "description": "Explore hidden corners of campus and capture its beauty. All camera types welcome!",
+          "image": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Portrait Photography Workshop",
+          "date": "Nov 24, 2024",
+          "description": "Learn professional portrait techniques including lighting, posing, and editing.",
+          "image": "https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Annual Photo Exhibition",
+          "date": "Dec 15-20, 2024",
+          "description": "Showcase your best work! Open submissions for all members. Cash prizes for top 3.",
+          "image": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=400&h=250&fit=crop"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=400&h=300&fit=crop",
+          "caption": "Photo Walk 2024"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=400&h=300&fit=crop",
+          "caption": "Portrait Workshop"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=400&h=250&fit=crop",
+          "caption": "Exhibition Opening"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=400&h=300&fit=crop",
+          "caption": "Student Showcase"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?w=400&h=300&fit=crop",
+          "caption": "Nature Photography Trip"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1502943693086-33b5b1cfdf2f?w=400&h=300&fit=crop",
+          "caption": "Editing Workshop"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Chess Club",
+      "category": "recreation",
+      "categoryName": "Recreation",
+      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=400&h=300&fit=crop",
+      "shortDescription": "Sharpen your strategic thinking and compete in tournaments. From beginners to masters, all skill levels...",
+      "fullDescription": "Sharpen your strategic thinking and compete in tournaments. From beginners to masters, all skill levels are welcome. Join us for regular practice sessions, coaching, and competitive play.",
+      "members": 67,
+      "president": "Vikram Singh",
+      "founded": "2014",
+      "schedule": "Tuesdays 6:00 PM",
+      "location": "Student Lounge, Building A",
+      "email": "chess@bmu.edu.in",
+      "phone": "+91 98765 43214",
+      "social": "@bmuchess",
+      "tags": ["Strategy", "Competition", "Mind Sports"],
+      "events": [
+        {
+          "title": "Inter-University Chess Tournament",
+          "date": "Nov 28, 2024",
+          "description": "Compete against players from universities across North India. Registration open for all members.",
+          "image": "https://images.unsplash.com/photo-1586165368502-1bad197a6461?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Grandmaster Workshop",
+          "date": "Dec 5, 2024",
+          "description": "Learn advanced tactics from International Grandmaster Vidit Gujrathi.",
+          "image": "https://images.unsplash.com/photo-1560174038-da43ac74f01b?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Blitz Chess Championship",
+          "date": "Dec 12, 2024",
+          "description": "Fast-paced blitz tournament. 5 minutes per player. Cash prizes for top 3!",
+          "image": "https://images.unsplash.com/photo-1528819622765-d6bcf132f793?w=400&h=250&fit=crop"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=400&h=300&fit=crop",
+          "caption": "Weekly Chess Meetup"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1586165368502-1bad197a6461?w=400&h=300&fit=crop",
+          "caption": "Tournament Finals 2024"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1560174038-da43ac74f01b?w=400&h=300&fit=crop",
+          "caption": "Strategy Session"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1528819622765-d6bcf132f793?w=400&h=300&fit=crop",
+          "caption": "Simultaneous Exhibition"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1611195974226-ef68e44e0f5f?w=400&h=300&fit=crop",
+          "caption": "Club Championship"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1543372029-1bbee4fdf56d?w=400&h=300&fit=crop",
+          "caption": "Training Workshop"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "National Service Scheme (NSS)",
+      "category": "service",
+      "categoryName": "Service",
+      "image": "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=400&h=300&fit=crop",
+      "shortDescription": "Committed to social service and community development. Participate in rural outreach programs, blood...",
+      "fullDescription": "Committed to social service and community development. Participate in rural outreach programs, blood donation drives, and educational initiatives to make a meaningful difference in society.",
+      "members": 421,
+      "president": "Ananya Desai",
+      "founded": "2008",
+      "schedule": "Sundays 9:00 AM",
+      "location": "NSS Office, Administrative Block",
+      "email": "nss@bmu.edu.in",
+      "phone": "+91 98765 43215",
+      "social": "@bmunss",
+      "tags": ["Social Service", "Community", "Outreach"],
+      "events": [
+        {
+          "title": "Blood Donation Camp",
+          "date": "Nov 19, 2024",
+          "description": "Annual blood donation drive in collaboration with local hospitals. Save lives by donating blood.",
+          "image": "https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Village Literacy Program",
+          "date": "Nov 26-27, 2024",
+          "description": "Weekend trip to nearby villages for teaching basic literacy and computer skills.",
+          "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Winter Clothing Drive",
+          "date": "Dec 1-15, 2024",
+          "description": "Collect and distribute warm clothes to underprivileged communities. Donation boxes at all hostels.",
+          "image": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=400&h=250&fit=crop"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=400&h=300&fit=crop",
+          "caption": "Community Outreach 2024"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=400&h=300&fit=crop",
+          "caption": "Blood Donation Camp"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=400&h=300&fit=crop",
+          "caption": "Village Education Initiative"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=400&h=300&fit=crop",
+          "caption": "Winter Relief Drive"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400&h=300&fit=crop",
+          "caption": "Health Awareness Camp"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1593113646773-028c64a8f1b8?w=400&h=300&fit=crop",
+          "caption": "NSS Annual Day"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Dance Society",
+      "category": "arts",
+      "categoryName": "Arts",
+      "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&h=300&fit=crop",
+      "shortDescription": "Express yourself through movement! We welcome all dance styles from classical Indian to contemporary and...",
+      "fullDescription": "Express yourself through movement! We welcome all dance styles from classical Indian to contemporary and hip-hop. Join us for workshops, performances, and inter-college competitions.",
+      "members": 134,
+      "president": "Ishita Mehra",
+      "founded": "2012",
+      "schedule": "Mondays & Fridays 5:00 PM",
+      "location": "Dance Studio, Sports Complex",
+      "email": "dance@bmu.edu.in",
+      "phone": "+91 98765 43216",
+      "social": "@bmudance",
+      "tags": ["Dance", "Performance", "Expression"],
+      "events": [
+        {
+          "title": "Rhythm Nights - Dance Showcase",
+          "date": "Nov 21, 2024",
+          "description": "Annual dance showcase featuring performances from all our dance groups. Open to all!",
+          "image": "https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Bollywood Dance Workshop",
+          "date": "Nov 29, 2024",
+          "description": "Learn Bollywood choreography from renowned choreographer Terence Lewis.",
+          "image": "https://images.unsplash.com/photo-1545224144-b38cd309ef69?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Inter-College Dance Battle",
+          "date": "Dec 14, 2024",
+          "description": "Compete in various categories: Solo, Duet, and Group. Prize pool worth ₹1 lakh!",
+          "image": "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=400&h=250&fit=crop"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400&h=300&fit=crop",
+          "caption": "Annual Performance 2024"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?w=400&h=300&fit=crop",
+          "caption": "Contemporary Workshop"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1545224144-b38cd309ef69?w=400&h=300&fit=crop",
+          "caption": "Bollywood Choreography"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=400&h=300&fit=crop",
+          "caption": "Competition Finals"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1547153760-18fc9498041d?w=400&h=300&fit=crop",
+          "caption": "Hip Hop Session"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1535525153412-5a42439a210d?w=400&h=300&fit=crop",
+          "caption": "Classical Dance Performance"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "BMU Sports Club",
+      "category": "recreation",
+      "categoryName": "Recreation",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=400&h=300&fit=crop",
+      "shortDescription": "Promoting fitness, teamwork, and sportsmanship across various athletic disciplines. From cricket and footba...",
+      "fullDescription": "Promoting fitness, teamwork, and sportsmanship across various athletic disciplines. From cricket and football to badminton and basketball, we offer opportunities for all skill levels to stay active and compete.",
+      "members": 356,
+      "president": "Kabir Rathore",
+      "founded": "2009",
+      "schedule": "Daily 6:00 AM & 5:00 PM",
+      "location": "Sports Complex",
+      "email": "sports@bmu.edu.in",
+      "phone": "+91 98765 43217",
+      "social": "@bmusports",
+      "tags": ["Athletics", "Fitness", "Teamwork"],
+      "events": [
+        {
+          "title": "Annual Sports Meet",
+          "date": "Nov 23-25, 2024",
+          "description": "Three-day sports festival featuring cricket, football, basketball, badminton, and athletics.",
+          "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Marathon for Mental Health",
+          "date": "Dec 3, 2024",
+          "description": "5K and 10K runs to raise awareness and funds for mental health initiatives. All welcome!",
+          "image": "https://images.unsplash.com/photo-1532444458054-01a7dd3e9fca?w=400&h=250&fit=crop"
+        },
+        {
+          "title": "Cricket Premier League",
+          "date": "Dec 8-15, 2024",
+          "description": "Inter-department cricket tournament. Form your team and register now!",
+          "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=400&h=250&fit=crop"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=400&h=300&fit=crop",
+          "caption": "Sports Complex"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&h=300&fit=crop",
+          "caption": "Athletics Championship"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1532444458054-01a7dd3e9fca?w=400&h=300&fit=crop",
+          "caption": "Marathon Event"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=400&h=300&fit=crop",
+          "caption": "Cricket Tournament"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400&h=300&fit=crop",
+          "caption": "Basketball Practice"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=400&h=300&fit=crop",
+          "caption": "Team Victory Celebration"
+        }
+      ]
+    }
+  ]
+}

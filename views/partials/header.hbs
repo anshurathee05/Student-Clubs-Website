@@ -1,0 +1,35 @@
+<header class="header">
+    <div class="container">
+        <div class="nav-brand">
+            <div class="logo">
+                <img src="/image.png" alt="BMU Logo" class="logo-circle">
+                <span class="brand-text">BMU</span>
+            </div>
+            <span class="nav-title">University Clubs</span>
+        </div>
+        <nav class="nav-menu">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/events" class="nav-link">Events</a>
+            <a href="/signup" class="nav-link" id="signupNavLink">Sign Up</a>
+            <a href="/profile" class="nav-link" id="profileNavLink" style="display: none;">Profile</a>
+            <a href="#" class="nav-link">Contact</a>
+        </nav>
+        <script>
+            // Check if user is logged in and show/hide navigation links
+            document.addEventListener('DOMContentLoaded', () => {
+                const currentStudent = localStorage.getItem('currentStudent');
+                const signupLink = document.getElementById('signupNavLink');
+                const profileLink = document.getElementById('profileNavLink');
+                
+                if (currentStudent) {
+                    if (signupLink) signupLink.style.display = 'none';
+                    if (profileLink) profileLink.style.display = 'block';
+                } else {
+                    if (signupLink) signupLink.style.display = 'block';
+                    if (profileLink) profileLink.style.display = 'none';
+                }
+            });
+        </script>
+    </div>
+</header>
+

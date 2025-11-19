@@ -1,0 +1,161 @@
+<div class="profile-container">
+    <div class="profile-wrapper">
+        <div class="profile-header">
+            <h1 class="profile-title">My Profile</h1>
+            <p class="profile-subtitle">View and manage your student profile</p>
+        </div>
+
+        <div id="profileContent" class="profile-content">
+            <!-- Profile will be loaded dynamically -->
+            <div class="loading">Loading profile...</div>
+        </div>
+
+        <div class="profile-actions">
+            <button onclick="logout()" class="btn btn-secondary">Logout</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Load and display student profile
+    async function loadProfile() {
+        const profileContent = document.getElementById('profileContent');
+        const currentStudent = localStorage.getItem('currentStudent');
+        
+        if (!currentStudent) {
+            profileContent.innerHTML = `
+                <div class="message error">
+                    <p>No profile found. Please <a href="/signup">sign up</a> first.</p>
+                </div>
+            `;
+            return;
+        }
+
+        try {
+            const student = JSON.parse(currentStudent);
+            
+            // Fetch updated data from server
+            const response = await fetch(`/api/students/${student._id}`);
+            let studentData = student;
+            
+            if (response.ok) {
+                studentData = await response.json();
+                // Update localStorage with latest data
+                localStorage.setItem('currentStudent', JSON.stringify(studentData));
+            }
+
+            // Fetch memberships from server (always get fresh data)
+            let memberships = [];
+            try {
+                const membershipsResponse = await fetch(`/api/memberships/student/${studentData._id || studentData.id}`);
+                if (membershipsResponse.ok) {
+                    memberships = await membershipsResponse.json();
+                    // Update localStorage with latest memberships
+                    studentData.memberships = memberships;
+                    localStorage.setItem('currentStudent', JSON.stringify(studentData));
+                }
+            } catch (error) {
+                console.error('Error loading memberships:', error);
+            }
+
+            // Display profile
+            profileContent.innerHTML = `
+                <div class="profile-card">
+                    <div class="profile-image-section">
+                        <div class="profile-image">
+                            <img src="${studentData.profileImage || 'https://via.placeholder.com/150'}" alt="${studentData.firstName} ${studentData.lastName}">
+                        </div>
+                    </div>
+                    
+                    <div class="profile-info-section">
+                        <div class="profile-info-group">
+                            <h2 class="profile-name">${studentData.firstName} ${studentData.lastName}</h2>
+                            <p class="profile-student-id">Student ID: ${studentData.studentId}</p>
+                        </div>
+
+                        <div class="profile-info-group">
+                            <h3 class="info-label">Personal Information</h3>
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <span class="info-key">Email:</span>
+                                    <span class="info-value">${studentData.email}</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-key">Course:</span>
+                                    <span class="info-value">${studentData.course}</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-key">Year:</span>
+                                    <span class="info-value">${studentData.year} Year</span>
+                                </div>
+                                ${studentData.bio ? `
+                                <div class="info-item full-width">
+                                    <span class="info-key">Bio:</span>
+                                    <span class="info-value">${studentData.bio}</span>
+                                </div>
+                                ` : ''}
+                            </div>
+                        </div>
+
+                        <div class="profile-info-group">
+                            <h3 class="info-label">Club Memberships</h3>
+                            ${memberships.length > 0 ? `
+                                <div class="memberships-grid">
+                                    ${memberships.map(membership => `
+                                        <div class="membership-card">
+                                            <div class="membership-info">
+                                                <h4 class="membership-club-name">${membership.clubName}</h4>
+                                                <p class="membership-date">Joined: ${new Date(membership.joinedDate).toLocaleDateString()}</p>
+                                                <span class="membership-role">${membership.role}</span>
+                                            </div>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            ` : `
+                                <p class="no-memberships">You haven't joined any clubs yet. <a href="/">Explore clubs</a> to join!</p>
+                            `}
+                        </div>
+                    </div>
+                </div>
+            `;
+        } catch (error) {
+            console.error('Error loading profile:', error);
+            profileContent.innerHTML = `
+                <div class="message error">
+                    <p>Error loading profile. Please try again.</p>
+                </div>
+            `;
+        }
+    }
+
+    function logout() {
+        if (confirm('Are you sure you want to logout?')) {
+            localStorage.removeItem('currentStudent');
+            // Update navigation
+            if (window.clubManager) {
+                window.clubManager.updateNavigation();
+            }
+            window.location.href = '/';
+        }
+    }
+
+    // Load profile when page loads
+    document.addEventListener('DOMContentLoaded', () => {
+        loadProfile();
+    });
+
+    // Refresh profile when returning to profile page (e.g., after joining a club)
+    window.addEventListener('focus', () => {
+        if (window.location.pathname === '/profile') {
+            loadProfile();
+        }
+    });
+
+    // Also refresh when storage changes (if another tab joins a club)
+    window.addEventListener('storage', (e) => {
+        if (e.key === 'currentStudent' && window.location.pathname === '/profile') {
+            loadProfile();
+        }
+    });
+</script>
+

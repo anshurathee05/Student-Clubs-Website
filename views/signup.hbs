@@ -1,0 +1,120 @@
+<div class="signup-container">
+    <div class="signup-form-wrapper">
+        <div class="signup-header">
+            <h1 class="signup-title">Join BMU University Clubs</h1>
+            <p class="signup-subtitle">Create your student profile and start joining clubs</p>
+        </div>
+
+        <form id="signupForm" class="signup-form">
+            <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password *</label>
+                <input type="password" id="password" name="password" required minlength="6">
+                <small>Must be at least 6 characters</small>
+            </div>
+
+            <div class="form-group">
+                <label for="studentId">Student ID *</label>
+                <input type="text" id="studentId" name="studentId" required>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Course *</label>
+                <input type="text" id="course" name="course" placeholder="e.g., B.Tech Computer Science" required>
+            </div>
+
+            <div class="form-group">
+                <label for="year">Year *</label>
+                <select id="year" name="year" required>
+                    <option value="">Select Year</option>
+                    <option value="First">First Year</option>
+                    <option value="Second">Second Year</option>
+                    <option value="Third">Third Year</option>
+                    <option value="Fourth">Fourth Year</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="bio">Bio (Optional)</label>
+                <textarea id="bio" name="bio" rows="4" placeholder="Tell us about yourself..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+
+            <div id="signupMessage" class="message"></div>
+        </form>
+
+        <div class="signup-footer">
+            <p>Already have an account? <a href="#" id="loginLink">Login</a></p>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.getElementById('signupForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const formData = {
+            firstName: document.getElementById('firstName').value,
+            lastName: document.getElementById('lastName').value,
+            email: document.getElementById('email').value,
+            password: document.getElementById('password').value,
+            studentId: document.getElementById('studentId').value,
+            course: document.getElementById('course').value,
+            year: document.getElementById('year').value,
+            bio: document.getElementById('bio').value
+        };
+
+        const messageDiv = document.getElementById('signupMessage');
+        messageDiv.textContent = '';
+        messageDiv.className = 'message';
+
+        try {
+            const response = await fetch('/api/students/signup', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(formData)
+            });
+
+            const data = await response.json();
+
+            if (response.ok) {
+                messageDiv.textContent = 'Account created successfully! Redirecting to home page...';
+                messageDiv.className = 'message success';
+                
+                // Store student info in localStorage
+                localStorage.setItem('currentStudent', JSON.stringify(data.student));
+                console.log('Student saved to localStorage:', data.student);
+                
+                setTimeout(() => {
+                    // Redirect with query parameter to trigger refresh
+                    window.location.href = '/?signedup=true';
+                }, 1500);
+            } else {
+                messageDiv.textContent = data.error || 'Error creating account. Please check your MongoDB connection.';
+                messageDiv.className = 'message error';
+                console.error('Signup error:', data.error);
+            }
+        } catch (error) {
+            messageDiv.textContent = 'Network error. Please try again.';
+            messageDiv.className = 'message error';
+        }
+    });
+</script>
+
